@@ -34,4 +34,7 @@ build/
 
 # Credenciales y archivos privados de Oracle
 src/main/resources/Wallet/
-src/main/resources/application.properties
+src/main/resources/application-oracle.properties
+
+### Base de datos local H2 ###
+data/
