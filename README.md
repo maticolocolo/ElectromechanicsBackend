@@ -6,8 +6,7 @@ API REST que usa la app Android **ElectroMechanics** (repositorio: https://githu
 
 | Nombre | Aporte |
 |---|---|
-| Matías [Apellido] | [completar] |
-| [Nombre compañero/a] | [completar] |
+| Matías Herrera |
 
 ## Microservicios
 
