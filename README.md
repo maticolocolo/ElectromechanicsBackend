@@ -126,3 +126,9 @@ mvnw.cmd test
 2. `GET http://localhost:8080/api/ordenes`.
 3. `POST http://localhost:8080/api/ordenes` con
    `{"titulo":"Cambio de luminarias","descripcion":"Reemplazo de 20 luminarias LED","sucursal":"Bodega Sur","direccion":"Camino Lo Boza 230","fechaProgramada":"2026-12-20 10:00","prioridad":"ALTA","tecnicoId":2,"supervisorId":1}`.
+
+
+   ## Trello
+   https://trello.com/invite/b/6ad8492633d9ab0dc8f1e5ef/ATTI0e573ed8b1c6394ae30711f7a85b486dD939BD4E/electromechanics-dsy1105
+   
+
